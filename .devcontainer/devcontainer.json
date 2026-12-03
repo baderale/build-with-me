@@ -2,10 +2,7 @@
   "name": "build-with-me",
   "build": {
     "dockerfile": "Dockerfile",
-    "args": { "INSTALL_CLAUDE": "true" }
-  },
-  "features": {
-    "ghcr.io/devcontainers/features/node:1": { "version": "lts" }
+    "args": { "INSTALL_CLAUDE": "false" }
   },
   "remoteUser": "vscode",
   "workspaceFolder": "/workspaces/build-with-me",
